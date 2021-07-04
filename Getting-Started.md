@@ -3,12 +3,10 @@
 * TypeScript (Programming Language) and NodeJS (Dependencies Manager)
 * Wampserver
 
-# Installation
-## WampServer
-
+## Wampserver
 1. Get Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions (x86 and x64):
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/QvgM0KN/visual.png" alt="visual" border="0"></a>
+<a href="https://ibb.co/RydxFy2"><img src="https://i.ibb.co/FVCSrV6/Wamplibraries.png" alt="Wamplibraries" border="0"></a>
 
 2. Download WampServer: https://www.wampserver.com/en/, and install it:
 
@@ -24,7 +22,7 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jJR9chf/val3.png" alt="val3" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/KGfHKkT/val4.png" alt="val4" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/26QnW6Y/googlecapture.png" alt="googlecapture" border="0"></a>
 
 
 3. Start WampServer and wait for a few minutes until all services are running (green color means it):
