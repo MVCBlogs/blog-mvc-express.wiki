@@ -1,6 +1,6 @@
 # Requirements
 * Visual Studio Code
-* Python (Programming Language) and PIP (Dependencies Manager)
+* Typescript (Programming Language) and NodeJS (Dependencies Manager)
 * Wampserver
 
 # Installation
