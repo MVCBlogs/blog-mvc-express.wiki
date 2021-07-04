@@ -1,6 +1,6 @@
 # Requirements
 * Visual Studio Code
-* TypeScript (Programming Language) and NodeJS (Dependencies Manager)
+* TypeScript (Programming Language) and NodeJS-NPM (Dependencies Manager)
 * Wampserver
 
 ## Wampserver
