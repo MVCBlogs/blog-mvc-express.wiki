@@ -39,3 +39,7 @@ Xampp -> https://www.apachefriends.org/es/download.html
 5. Click on **New**, write the name **blog_express** and create it.
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
+
+## NodeJs
+
+Install Node.js (which includes NPM) from this link https://nodejs.org/en/download/
