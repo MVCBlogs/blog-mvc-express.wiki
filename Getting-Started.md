@@ -1,6 +1,6 @@
 # Requirements
 * Visual Studio Code
-* TypeScript (Programming Language) and NodeJS-NPM (Dependencies Manager)
+* NodeJS and NPM
 * Wampserver
 
 ## Wampserver
@@ -43,3 +43,17 @@ Xampp -> https://www.apachefriends.org/es/download.html
 ## NodeJs
 
 Install Node.js (which includes NPM) from this link https://nodejs.org/en/download/
+
+## Visual Studio Code
+
+1. Download and install Visual Studio Code (Select your current O.S): https://code.visualstudio.com/download.
+
+## Blog MVC Express
+
+1. Download the project from GitHub: https://github.com/MVCBlogs/blog-mvc-django/ (download it as a .zip):
+
+<a href="https://ibb.co/wzZNbZL"><img src="https://i.ibb.co/Nyg6kg3/github.png" alt="github" border="0"></a>
+
+2. Open Visual Studio and open the project folder (once you have unzipped it), on left side should look like this:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/74ZLtvY/Getting-stared-new.png" alt="Getting-stared-new" border="0"></a>
