@@ -8,7 +8,7 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/LQSJ7fd/use2.png" alt="use2" border="0"></a>
 
-3. write `npm start` or `npm run start`:
+3. Write `npm start` or `npm run start`:
 
 <a href="https://ibb.co/DLrTFXS"><img src="https://i.ibb.co/CWPDydT/use5.png" alt="use5" border="0"></a>
 
